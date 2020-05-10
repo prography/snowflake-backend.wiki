@@ -36,6 +36,7 @@ POST /accounts/
 | dated_join | string | 가입한 날짜 |
 
 <br/>
+
 ## 토큰 발급
 ```
 POST /api/token/
@@ -56,6 +57,7 @@ results안에 담겨 오는 것이 아닌 아래와 동일하게 return 됨
 | access   | string  | access 토큰 값 (접근할 때 사용) |
 
 <br/>
+
 ## access 토큰 재발급
 refresh 토큰을 이용해 access 토큰을 재발급 받을 수 있습니다.
 ```
