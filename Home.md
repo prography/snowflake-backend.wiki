@@ -10,7 +10,7 @@
 response body는 항상 다음과 같은 형태로 제공 됩니다. results 안에 내용만 달라집니다.
 | name | type   | description               |
 | ---- | ------ | ------------------------- |
-| count | integer | return 되는 개수 |
+| count | integer | return 되는 results의 총 개수 |
 | next | string | 다음 페이지 url, 없을 경우 null |
 | previous | string | 다음 페이지 url, 없을 경우 null |
 | results | array | 결과 값들이 담겨있는 배열 |
