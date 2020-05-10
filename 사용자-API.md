@@ -24,7 +24,7 @@ POST /accounts/
 | gender*    | integer | (1, "남"), (2, "여"), (3, "선택안함")      |
 | partner_gender*   | integer | (1, "남"), (2, "여"), (3, "모두"), (4, "선택안함") |
 
-### Response Body results
+### Response Body - results
 | name      | type    | description        |
 | --------- | ------- | ------------------ |
 | id      | integer | user의 pk 값. 고유한 id      |
@@ -99,7 +99,7 @@ GET /accounts/{id}/
 | ------- | ------- | ----------- |
 | id | integer | user의 id값 |
 
-### response-body
+### Response Body
 | name      | type    | description        |
 | --------- | ------- | ------------------ |
 | id      | integer | user의 pk 값. 고유한 id      |
