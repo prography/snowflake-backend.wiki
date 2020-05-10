@@ -1,6 +1,6 @@
 눈송이 어플리케이션 API입니다.
 
-### 목록
+## 목록
 - [첫화면 api](https://github.com/prography/snowflake-backend/wiki/%EC%B2%AB-%ED%99%94%EB%A9%B4-API)
 - [사용자 api](https://github.com/prography/snowflake-backend/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-API)
 - 제품 api
@@ -14,3 +14,6 @@ response body는 항상 다음과 같은 형태로 제공 됩니다. results 안
 | next | string | 다음 페이지 url |
 | previous | string | 다음 페이지 url |
 | results | array | 결과 값들 담겨있는 배열 |
+
+### 예시 이미지
+![예시 이미지](https://user-images.githubusercontent.com/26567962/81498178-54c88f80-92fe-11ea-8a19-24b47171f938.png)
