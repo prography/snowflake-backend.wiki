@@ -7,7 +7,7 @@ GET /home/welcome-cards/
 ~~~
 
 
-### response-body
+### Response Body
 | name | type   | description               |
 | ---- | ------ | ------------------------- |
 | title | string | 제목 |
@@ -21,3 +21,6 @@ GET /home/welcome-cards/
 | status | string | 'PUB'- published, 'DEL' - Deleted, 'DRAFT' - Draft |
 
 status는 항상 'PUB'이 들어가지만 혹시 몰라서 적어둠
+
+### Success Response
+Code: 200 OK
