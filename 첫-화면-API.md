@@ -7,8 +7,7 @@ GET /home/welcome-cards/
 ~~~
 
 
-
-### response-body results 안의 내용
+### response-body
 | name | type   | description               |
 | ---- | ------ | ------------------------- |
 | title | string | 제목 |
