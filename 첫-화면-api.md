@@ -23,10 +23,10 @@ GET /home/welcome-cards/
 | created_at | string | 생성된 날짜 |
 | updated_at | string | 업데이트 된 날짜 |
 | button_src | string | 버튼 누르면 이동할 페이지 |
-| image | string | 포함된 이미지 |
+| image | string | 포함된 이미지 url |
 | row | integer | 몇 번째 열인지 |
 | col | string | 몇 번째 행인지 |
-| status | string | 'PUB' published 된 상태 |
+| status | string | 'PUB'- published, 'DEL' - Deleted, 'DRAFT' - Draft |
 
 ### 예시 이미지
 ![return 예시](https://user-images.githubusercontent.com/26567962/81496367-3bb9e180-92f2-11ea-8a6c-6c1745e5a02a.png)
