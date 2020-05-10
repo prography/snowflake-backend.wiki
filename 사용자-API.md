@@ -1,4 +1,4 @@
-- 회원가입
+- [회원가입](
 - 토큰 발급
 - access 토큰 재발급
 - 회원 정보 보기 (detail)
@@ -36,6 +36,9 @@ POST /accounts/
 | partner_gender   | integer | (1, "남"), (2, "여"), (3, "모두"), (4, "선택안함") |
 | dated_join | string | 가입한 날짜 |
 
+### Success Response
+Code: 201 Created
+
 <br/>
 
 ## 토큰 발급
@@ -57,6 +60,9 @@ results안에 담겨 오는 것이 아닌 아래와 동일하게 return 됨
 | refresh   | string | refresh 토큰 값 (토큰을 새로 발급 받을 때 사용)     |
 | access   | string  | access 토큰 값 (접근할 때 사용) |
 
+### Success Response
+Code: 201 Created
+
 <br/>
 
 ## access 토큰 재발급
@@ -77,6 +83,9 @@ results안에 담겨 오는 것이 아닌 아래와 동일하게 return 됨
 | name      | type    | description        |
 | --------- | ------- | ------------------ |
 | access   | string  | access 토큰 값 (접근할 때 사용) |
+
+### Success Response
+Code: 201 Created
 
 <br/>
 
@@ -101,6 +110,9 @@ GET /accounts/{id}/
 | gender    | integer | (1, "남"), (2, "여"), (3, "선택안함")         |
 | partner_gender   | integer | (1, "남"), (2, "여"), (3, "모두"), (4, "선택안함") |
 | dated_join | string | 가입한 날짜 |
+
+### Success Response
+Code: 200 OK
 
 <br/>
 
