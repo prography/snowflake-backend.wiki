@@ -22,7 +22,7 @@ POST /accounts/
 | gender*    | integer | (1, "남"), (2, "여"), (3, "선택안함")      |
 | partner_gender*   | integer | (1, "남"), (2, "여"), (3, "모두"), (4, "선택안함") |
 
-### request-body
+### response-body
 | name      | type    | description        |
 | --------- | ------- | ------------------ |
 | email      | string | email 값      |
