@@ -1,1 +1,16 @@
-Welcome to the snowflake-backend wiki!
+눈송이 어플리케이션 API입니다.
+
+### 목록
+- [첫화면 api](https://github.com/prography/snowflake-backend/wiki/%EC%B2%AB-%ED%99%94%EB%A9%B4-API)
+- 사용자 api
+- 제품 api
+- 리뷰 api
+
+### response-body
+response body는 항상 다음과 같은 형태로 제공 됨. result 안에 내용만 달라짐
+| name | type   | description               |
+| ---- | ------ | ------------------------- |
+| count | integer | 총 card의 개수 |
+| next | string | 다음 페이지 url |
+| previous | string | 다음 페이지 url |
+| results | array | 결과 값들 담겨있는 배열 |
