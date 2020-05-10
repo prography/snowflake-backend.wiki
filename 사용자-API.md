@@ -20,7 +20,7 @@ POST /accounts/
 | image     | file  | 사용자 프로필 사진          |
 | social | integer  | 소셜 로그인 한 경우 표시 (1, "kakao"), (2, "naver") |
 | gender*    | integer | (1, "남"), (2, "여"), (3, "선택안함")      |
-| partner_gender*   | integer | (1, "남"), (2, "여"), (3, "선택안함") |
+| partner_gender*   | integer | (1, "남"), (2, "여"), (3, "모두"), (4, "선택안함") |
 
 ### request-body
 | name      | type    | description        |
