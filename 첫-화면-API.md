@@ -25,7 +25,7 @@ GET /home/welcome-cards/
 | button_src | string | 버튼 누르면 이동할 페이지 |
 | image | string | 포함된 이미지 url |
 | row | integer | 최상단부터 몇번째 row 인지 의미 |
-| col | string | 좌측부터 몇번째 col 인지 의미(row 가 같은 경우, 같은 row 에 위치하며 슬라이더 형태로 카드가 나열되는 것을 의미) |
+| col | integer | 좌측부터 몇번째 col 인지 의미(row 가 같은 경우, 같은 row 에 위치하며 슬라이더 형태로 카드가 나열되는 것을 의미) |
 | status | string | 'PUB'- published, 'DEL' - Deleted, 'DRAFT' - Draft |
 
 status는 항상 'PUB'이 들어가지만 혹시 몰라서 적어둠
