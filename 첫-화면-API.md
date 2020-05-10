@@ -6,16 +6,9 @@
 GET /home/welcome-cards/
 ~~~
 
-### response-body
 
-| name | type   | description               |
-| ---- | ------ | ------------------------- |
-| count | integer | 총 card의 개수 |
-| next | string | 다음 페이지 url |
-| previous | string | 다음 페이지 url |
-| results | array | 결과 값들 담겨있는 배열 |
 
-#### results 안의 내용
+### response-body results 안의 내용
 | name | type   | description               |
 | ---- | ------ | ------------------------- |
 | title | string | 제목 |
