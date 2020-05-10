@@ -116,6 +116,45 @@ Code: 200 OK
 
 <br/>
 
+## 회원 정보 수정
+```
+PUT /accounts/{id}/
+```
+
+### Url Parameter
+| name    | type    | description |
+| ------- | ------- | ----------- |
+| id | integer | user의 id값 |
+
+### Request Body
+*은 필수 항목
+| name      | type    | description        |
+| --------- | ------- | ------------------ |
+| email*      | string | email 값      |
+| password*      | string |  비밀번호      |
+| nickname*   | string  | 닉네임 |
+| image     | file  | 사용자 프로필 사진          |
+| social | integer  | 소셜 로그인 한 경우 표시 (1, "kakao"), (2, "naver") |
+| gender*    | integer | (1, "남"), (2, "여"), (3, "선택안함")      |
+| partner_gender*   | integer | (1, "남"), (2, "여"), (3, "모두"), (4, "선택안함") |
+
+### Response Body
+| name      | type    | description        |
+| --------- | ------- | ------------------ |
+| id      | integer | user의 pk 값. 고유한 id      |
+| email      | string | email 값      |
+| nickname   | string  | 닉네임 |
+| image     | file  | 사용자 프로필 사진          |
+| social | integer  | 소셜 로그인 한 경우 표시 (1, "kakao"), (2, "naver")|
+| gender    | integer | (1, "남"), (2, "여"), (3, "선택안함")         |
+| partner_gender   | integer | (1, "남"), (2, "여"), (3, "모두"), (4, "선택안함") |
+| dated_join | string | 가입한 날짜 |
+
+### Success Response
+Code: 200 OK
+
+<br/>
+
 ## 회원 탈퇴
 ```
 DELETE /accounts/{id}/
