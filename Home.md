@@ -1,10 +1,10 @@
 눈송이 어플리케이션 API 문서입니다.
 
 ## 목록
-- [첫화면 api](https://github.com/prography/snowflake-backend/wiki/%EC%B2%AB-%ED%99%94%EB%A9%B4-API)
-- [사용자 api](https://github.com/prography/snowflake-backend/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-API)
-- 제품 api
-- 리뷰 api
+- [첫 화면](https://github.com/prography/snowflake-backend/wiki/%EC%B2%AB-%ED%99%94%EB%A9%B4-API)
+- [사용자](https://github.com/prography/snowflake-backend/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-API)
+- 제품
+- 리뷰
 
 ## response-body
 response body는 항상 다음과 같은 형태로 제공 되며, results 안에 내용만 달라집니다.<br/>
