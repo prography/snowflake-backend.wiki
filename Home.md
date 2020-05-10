@@ -6,7 +6,7 @@
 - 제품 API
 - 리뷰 API
 
-## response-body
+## Response Body
 list 형태로 제공되는 response body는 항상 다음과 같은 형태로 제공 되며, results 안에 내용만 달라집니다.<br/>
 | name | type   | description               |
 | ---- | ------ | ------------------------- |
