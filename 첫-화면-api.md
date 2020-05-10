@@ -6,7 +6,7 @@
 GET /home/welcome-cards/
 ~~~
 
-##### response-body
+### response-body
 
 | name | type   | description               |
 | ---- | ------ | ------------------------- |
@@ -15,7 +15,7 @@ GET /home/welcome-cards/
 | previous | string | 다음 페이지 url |
 | results | array | 결과 값들 담겨있는 배열 |
 
-**results 안의 내용**
+#### results 안의 내용
 | name | type   | description               |
 | ---- | ------ | ------------------------- |
 | title | string | 제목 |
@@ -28,5 +28,5 @@ GET /home/welcome-cards/
 | col | string | 몇 번째 행인지 |
 | status | string | 'PUB' published 된 상태 |
 
-**예시 이미지**
+### 예시 이미지
 ![return 예시](https://user-images.githubusercontent.com/26567962/81496367-3bb9e180-92f2-11ea-8a6c-6c1745e5a02a.png)
