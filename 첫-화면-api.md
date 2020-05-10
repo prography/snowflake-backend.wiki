@@ -1,6 +1,10 @@
+- 첫 화면 카드
+
 ## 첫 화면 card
 
-``` GET /home/welcome-cards/ ```
+~~~url
+GET /home/welcome-cards/
+~~~
 
 ##### response-body
 
