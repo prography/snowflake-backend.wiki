@@ -12,7 +12,7 @@
 POST /accounts/
 ```
 
-### request-body
+### Request Body
 *은 필수 항목
 | name      | type    | description        |
 | --------- | ------- | ------------------ |
@@ -24,7 +24,7 @@ POST /accounts/
 | gender*    | integer | (1, "남"), (2, "여"), (3, "선택안함")      |
 | partner_gender*   | integer | (1, "남"), (2, "여"), (3, "모두"), (4, "선택안함") |
 
-### response-body results
+### Response Body results
 | name      | type    | description        |
 | --------- | ------- | ------------------ |
 | id      | integer | user의 pk 값. 고유한 id      |
@@ -46,14 +46,14 @@ Code: 201 Created
 POST /api/token/
 ```
 
-### request-body
+### Request Body
 *은 필수 항목
 | name      | type    | description        |
 | --------- | ------- | ------------------ |
 | email*      | string | email 값      |
 | password*      | string |  비밀번호      |
 
-### response-body
+### Response Body
 results안에 담겨 오는 것이 아닌 아래와 동일하게 return 됨
 | name      | type    | description        |
 | --------- | ------- | ------------------ |
@@ -71,14 +71,14 @@ refresh 토큰을 이용해 access 토큰을 재발급 받을 수 있습니다.
 POST /api/token/refresh/
 ```
 
-### request-body
+### Request Body
 *은 필수 항목
 | name      | type    | description        |
 | --------- | ------- | ------------------ |
 | refresh*      | string | refresh 토큰 값      |
 
 
-### response-body
+### Response Body
 results안에 담겨 오는 것이 아닌 아래와 동일하게 return 됨
 | name      | type    | description        |
 | --------- | ------- | ------------------ |
@@ -94,7 +94,7 @@ Code: 201 Created
 GET /accounts/{id}/
 ```
 
-### url-parameter
+### Url Parameter
 | name    | type    | description |
 | ------- | ------- | ----------- |
 | id | integer | user의 id값 |
@@ -121,7 +121,7 @@ Code: 200 OK
 DELETE /accounts/{id}/
 ```
 
-### url-parameter
+### Url Parameter
 | name    | type    | description |
 | ------- | ------- | ----------- |
 | id | integer | user의 id값 |
