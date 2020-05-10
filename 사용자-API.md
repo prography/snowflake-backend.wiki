@@ -104,7 +104,7 @@ GET /accounts/{id}/
 
 <br/>
 
-## 회원 정보 수정
+## 회원 탈퇴
 ```
 DELETE /accounts/{id}/
 ```
