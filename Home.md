@@ -16,7 +16,7 @@ list 형태로 제공되는 response body는 항상 다음과 같은 형태로 �
 | results | array | 결과 값들이 담겨있는 배열 |
 
 ### 예시
-```
+```json
 {
     "count": 1,
     "next": null,
@@ -28,4 +28,3 @@ list 형태로 제공되는 response body는 항상 다음과 같은 형태로 �
     ]
 }
 ```
-![예시 이미지](https://user-images.githubusercontent.com/26567962/81498178-54c88f80-92fe-11ea-8a19-24b47171f938.png)
