@@ -3,8 +3,8 @@
 ## 목록
 - [첫 화면 API](https://github.com/prography/snowflake-backend/wiki/%EC%B2%AB-%ED%99%94%EB%A9%B4-API)
 - [사용자 API](https://github.com/prography/snowflake-backend/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-API)
-- 제품 API
-- 리뷰 API
+- [제품 API](https://github.com/prography/snowflake-backend/wiki/%EC%A0%9C%ED%92%88-API)
+- [리뷰 API]()
 
 ## Response Body
 list 형태로 제공되는 response body는 항상 다음과 같은 형태로 제공 되며, results 안에 내용만 달라집니다.<br/>
