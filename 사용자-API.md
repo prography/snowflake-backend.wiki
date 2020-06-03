@@ -94,10 +94,10 @@ Code: 201 Created
 PUT /accounts/{id}/
 ```
 
-### Url Parameter
+### URL Parameter
 | name    | type    | description |
 | ------- | ------- | ----------- |
-| id | integer | user의 id값 |
+| id* | integer | user의 id값 |
 
 ### Request Body
 *은 필수 항목
