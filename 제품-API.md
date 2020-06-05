@@ -47,6 +47,7 @@ GET /products/condom/trio/
 <br/>
 | name | type   | description               |
 | ---- | ------ | ------------------------- |
+| id | integer | 제품의 id |
 | name_kor | string | 제품 명 한글 |
 | name_eng | string | 제품 명 영어 |
 | thumbnail | string | 제품 썸네일 이미지 |
@@ -68,6 +69,7 @@ GET /products/condom/top-n/
 ### Response Body
 | name | type   | description               |
 | ---- | ------ | ------------------------- |
+| id | integer | 제품의 id |
 | name_kor | string | 제품 명 한글 |
 | name_eng | string | 제품 명 영어 |
 | thumbnail | string | 제품 썸네일 이미지 |
@@ -95,6 +97,7 @@ GET /products/condom/
 ### Response Body
 | name | type   | description               |
 | ---- | ------ | ------------------------- |
+| id | integer | 제품의 id |
 | name_kor | string | 제품 명 한글 |
 | name_eng | string | 제품 명 영어 |
 | thumbnail | string | 제품 썸네일 이미지 |
@@ -125,6 +128,7 @@ GET /products/condom/{id}
 ### Response Body
 | name | type   | description               |
 | ---- | ------ | ------------------------- |
+| id | integer | 제품의 id |
 | name_kor | string | 제품 명 한글 |
 | name_eng | string | 제품 명 영어 |
 | thumbnail | string | 제품 썸네일 이미지 |
